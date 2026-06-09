@@ -1,0 +1,8 @@
+.env
+*.pdf
+venv/
+__pycache__/
+*.pyc
+*.pyo
+faiss_index/
+.DS_Store
